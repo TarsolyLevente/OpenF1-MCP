@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openf1-mcp"
+version = "0.1.0"
+description = "MCP server for the OpenF1 API plus a PydanticAI agent that answers F1 questions with charts"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3",
+    "httpx>=0.28",
+    "pydantic-ai-slim[google,mcp]>=2.75",
+    "streamlit>=1.67",
+    "plotly>=7.2",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
