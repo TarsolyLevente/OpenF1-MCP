@@ -1,0 +1,18 @@
+# Runtime dependencies, pinned to the versions the tests and eval ran with.
+# pyproject.toml holds the looser ranges; keep the two in step.
+#
+#   pip install -r requirements.txt
+#
+# For development (pytest), use `pip install -e ".[dev]"` instead.
+
+mcp==2.3.0
+httpx==0.28.1
+pydantic-ai-slim[openai,google,mcp]==2.75.0
+streamlit==1.67.0
+plotly==7.2.0
+python-dotenv==1.2.4
+
+# The project itself (src/agent, src/openf1_mcp). app.py imports `agent`, and
+# the agent starts the MCP server with `python -m openf1_mcp.server`, so both
+# packages must be installed, not just on the path.
+-e .
