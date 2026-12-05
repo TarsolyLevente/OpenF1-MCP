@@ -1,0 +1,9 @@
+# qwen3.5:4b with a 16k context window. Ollama's default is 4096 tokens, and its OpenAI-compatible
+# endpoint (which pydantic-ai uses) can't change that per request. A full season of sessions
+# alone is several thousand tokens, and Ollama silently drops the oldest tokens, including the
+# instructions, when the conversation doesn't fit.
+#
+#   ollama pull qwen3.5:4b
+#   ollama create qwen3.5-16k:4b -f ollama/Modelfile
+FROM qwen3.5:4b
+PARAMETER num_ctx 64000

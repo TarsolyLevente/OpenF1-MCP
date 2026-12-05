@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 dependencies = [
     "mcp>=2.3",
     "httpx>=0.28",
-    "pydantic-ai-slim[google,mcp]>=2.75",
+    "pydantic-ai-slim[openai,google,mcp]>=2.75",
     "streamlit>=1.67",
     "plotly>=7.2",
     "python-dotenv>=1.0",
