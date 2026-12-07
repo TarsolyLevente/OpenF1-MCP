@@ -1,5 +1,8 @@
 # OpenF1-MCP
 
+**20. MCP server and agent for a public data API**
+
+Wrap one public API from Section A, such as BKK, Open-Meteo or Eurostat, as an MCP server with well-designed tools. Then build an agent that answers natural-language questions with charts. Report failure cases and how better tool descriptions fixed them.
 
 - **Source code:** [github.com/tarsolylevente/openf1-mcp](https://github.com/tarsolylevente/openf1-mcp)
 - **Live demo:** [openf1-mcp.streamlit.app](https://openf1-mcp.streamlit.app/)
